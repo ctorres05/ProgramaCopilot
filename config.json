@@ -1,0 +1,45 @@
+{
+    "logging": {
+        "level_1": "INFO",
+        "level": "ERROR",
+        "file_path": "iol_scraper_%Y-%m-%d.log",
+        "rotation": {
+            "when": "midnight",
+            "interval": 1,
+            "backupCount": 30
+        }
+    },
+    "server": {
+        "host": "127.0.0.1",
+        "port": 5000,
+        "debug": true
+    },
+    "scraping": {
+        "timeout": 15,
+        "max_retries": 3,
+        "wait_time": 2,
+        "urls": {
+            "monedas": "https://iol.invertironline.com/mercado/cotizaciones/argentina/monedas",
+            "cauciones": "https://iol.invertironline.com/mercado/cotizaciones/argentina/cauciones/todas",
+            "fondos": "https://iol.invertironline.com/mercado/cotizaciones/argentina/fondos/todos"
+        }
+    },
+    "limits": {
+        "max_dolar_records": 6,
+        "caucion_alert_threshold": 55,
+        "cache_duration": 60,
+        "mejor_fondo_threshold": 2.0
+    },
+    "email": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "smtp_username": "carlos.ctorres@gmail.com",
+        "smtp_password": "svyb tzjo zhbh vzib",
+        "from_email": "carlos.ctorres@gmail.com",
+        "alert_recipients": [
+            "carlos.ctorres@gmail.com",
+            "otro.correo@gmail.com",
+            "tercer.correo@empresa.com"
+        ]
+    }
+}
