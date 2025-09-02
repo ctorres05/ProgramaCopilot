@@ -28,7 +28,7 @@
         "max_dolar_records": 6,
         "caucion_alert_threshold": 55,
         "cache_duration": 60,
-        "mejor_fondo_threshold": 2.0
+        "mejor_fondo_threshold": 2
     },
     "email": {
         "smtp_server": "smtp.gmail.com",

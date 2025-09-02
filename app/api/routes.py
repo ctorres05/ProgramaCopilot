@@ -1,4 +1,5 @@
 from flask_restx import Api
+from flask import redirect
 
 def setup_routes(app):
     """Configura todas las rutas de la API"""
@@ -8,6 +9,11 @@ def setup_routes(app):
              description="API que obtiene datos de cotizaciones y los retorna en JSON",
              doc='/swagger',  # URL para la documentación Swagger
              prefix='/api')
+    
+    # Crear ruta principal que redirija a Swagger
+    @app.route('/')
+    def index():
+        return redirect('/swagger')
     
     # Crear namespace
     ns = api.namespace("", description="Operaciones principales")

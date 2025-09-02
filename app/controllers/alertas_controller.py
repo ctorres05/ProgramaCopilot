@@ -24,6 +24,8 @@ class AvisoMailCaucion(Resource):
 
             # Filtrar cauciones que superan el umbral
             umbral = config["limits"]["caucion_alert_threshold"]
+            logger.debug(f"Valor de caucion_alert_threshold cargado desde config: {umbral}")
+            
             cauciones_alertar = []
             
             for caucion in cauciones:

@@ -796,7 +796,7 @@ function llenarFormularioConfiguracion(config) {
     
     // Limits
     document.getElementById('limits-max-dolar-records').value = config.limits?.max_dolar_records || 6;
-    document.getElementById('limits-caucion-alert-threshold').value = config.limits?.caucion_alert_threshold || 55;
+    document.getElementById('limits-caucion-alert-threshold').value = config.limits?.caucion_alert_threshold || '';
     document.getElementById('limits-cache-duration').value = config.limits?.cache_duration || 60;
     document.getElementById('limits-mejor-fondo-threshold').value = config.limits?.mejor_fondo_threshold || 2.0;
     
